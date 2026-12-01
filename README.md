@@ -112,4 +112,4 @@ When video editing, having extra frames before and after a clip is critical for 
 - `Effective End = End + 1.0s`
 
 ### Hardware Acceleration (NVENC)
-4K YouTube streams are encoded in VP9 or AV1, which cause timeline lag in Adobe Premiere Pro on Windows. The default profile automatically re-encodes the downloaded slice to high-bitrate H.264 using NVIDIA NVENC (`-c:v h264_nvenc -cq 18 -preset p4 -c:a aac -b:a 320k`). If an NVIDIA GPU is not detected, the app automatically falls back to CPU `libx264`.
+4K YouTube streams are encoded in VP9 or AV1, which cause timeline lag in Adobe Premiere Pro on Windows. The default profile automatically re-encodes the downloaded slice to high-bitrate H.264 using NVIDIA NVENC (`-c:v h264_nvenc -cq 18 -preset p4 -c:a aac -b:a 320k`). If an NVIDIA GPU is not detected, the app automatically falls back to CPU `libx264`. and does it better
